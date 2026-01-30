@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Zul Landeros | Catálogo</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <header class="header">
+    <div class="wrap">
+      <h1 class="title">Zul Landeros</h1>
+      <p class="subtitle">Catálogo de calzado — filtra por marca y talla, o busca por color/modelo.</p>
+
+      <div class="controls">
+        <input id="buscar" class="buscar" type="text" placeholder="Buscar (ej: Nike negro, Jordan 27, dama...)" />
+
+        <div class="filters">
+          <div class="filter">
+            <label for="f_marca">Marca</label>
+            <select id="f_marca"></select>
+          </div>
+
+          <div class="filter">
+            <label for="f_talla">Talla</label>
+            <select id="f_talla"></select>
+          </div>
+        </div>
+
+        <div class="buttons">
+          <button id="btn_recargar" class="btn">Recargar</button>
+          <button id="btn_limpiar" class="btn btn-lite">Limpiar</button>
+        </div>
+
+        <div id="estado" class="estado">Cargando…</div>
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section id="catalogo" class="catalogo"></section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap">
+      <small>© <span id="year"></span> Zul Landeros</small>
+    </div>
+  </footer>
+
+  <!-- MUY IMPORTANTE: module -->
+  <script type="module" src="script.js"></script>
+</body>
+</html>
